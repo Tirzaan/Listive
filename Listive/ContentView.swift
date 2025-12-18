@@ -6,16 +6,35 @@
 //
 
 import SwiftUI
+import SFSymbols
+import SwiftfulUI
 
 struct ContentView: View {
+    @State private var path = NavigationPath()
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+//        TabView {
+//            Tab("home", systemImage: SFSymbol.houseFill) {
+//                HomeView()
+//            }
+//            
+//            Tab("Settings", systemImage: SFSymbol.gear) {
+//                SettingsView()
+//            }
+//        }
+        
+        NavigationStack(path: $path) {
+            Text("Home")
+                .asButton {
+                    path.append("HomeView")
+                }
         }
-        .padding()
+        .navigationTitle("Testing")
+        .navigationDestination(for: String.self) { value in
+            if value == "HomeView" {
+                HomeView()
+            }
+        }
     }
 }
 

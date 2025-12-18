@@ -6,6 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		99B6EC752EF0C16F00761283 /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = 99B6EC742EF0C16F00761283 /* SDWebImageSwiftUI */; };
+		99B6EC782EF0C19100761283 /* SwiftfulUI in Frameworks */ = {isa = PBXBuildFile; productRef = 99B6EC772EF0C19100761283 /* SwiftfulUI */; };
+		99B6ECA02EF0CB1000761283 /* SFSymbols in Frameworks */ = {isa = PBXBuildFile; productRef = 99B6EC9F2EF0CB1000761283 /* SFSymbols */; };
+		99B6ECC82EF0FA1200761283 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 99B6ECC72EF0FA1200761283 /* FirebaseAuth */; };
+		99B6ECCA2EF0FA1200761283 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 99B6ECC92EF0FA1200761283 /* FirebaseFirestore */; };
+		99B6ECCC2EF0FA1200761283 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 99B6ECCB2EF0FA1200761283 /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		9995B32F2EF0BB75004A0C6D /* Listive.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Listive.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +32,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				99B6ECA02EF0CB1000761283 /* SFSymbols in Frameworks */,
+				99B6EC782EF0C19100761283 /* SwiftfulUI in Frameworks */,
+				99B6EC752EF0C16F00761283 /* SDWebImageSwiftUI in Frameworks */,
+				99B6ECCA2EF0FA1200761283 /* FirebaseFirestore in Frameworks */,
+				99B6ECC82EF0FA1200761283 /* FirebaseAuth in Frameworks */,
+				99B6ECCC2EF0FA1200761283 /* FirebaseStorage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +80,12 @@
 			);
 			name = Listive;
 			packageProductDependencies = (
+				99B6EC742EF0C16F00761283 /* SDWebImageSwiftUI */,
+				99B6EC772EF0C19100761283 /* SwiftfulUI */,
+				99B6EC9F2EF0CB1000761283 /* SFSymbols */,
+				99B6ECC72EF0FA1200761283 /* FirebaseAuth */,
+				99B6ECC92EF0FA1200761283 /* FirebaseFirestore */,
+				99B6ECCB2EF0FA1200761283 /* FirebaseStorage */,
 			);
 			productName = Listive;
 			productReference = 9995B32F2EF0BB75004A0C6D /* Listive.app */;
@@ -94,6 +115,12 @@
 			);
 			mainGroup = 9995B3262EF0BB75004A0C6D;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				99B6EC732EF0C16F00761283 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */,
+				99B6EC762EF0C19100761283 /* XCRemoteSwiftPackageReference "SwiftfulUI" */,
+				99B6EC9E2EF0CB1000761283 /* XCRemoteSwiftPackageReference "SFSymbols" */,
+				99B6ECC62EF0FA1200761283 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9995B3302EF0BB75004A0C6D /* Products */;
 			projectDirPath = "";
@@ -266,7 +293,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.Imaginator1.Listive;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Imaginator.Listive;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -298,7 +325,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.Imaginator1.Listive;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Imaginator.Listive;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -332,6 +359,74 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		99B6EC732EF0C16F00761283 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImageSwiftUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.4;
+			};
+		};
+		99B6EC762EF0C19100761283 /* XCRemoteSwiftPackageReference "SwiftfulUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwiftfulThinking/SwiftfulUI";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.0;
+			};
+		};
+		99B6EC9E2EF0CB1000761283 /* XCRemoteSwiftPackageReference "SFSymbols" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Tirzaan/SFSymbols.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.3;
+			};
+		};
+		99B6ECC62EF0FA1200761283 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		99B6EC742EF0C16F00761283 /* SDWebImageSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 99B6EC732EF0C16F00761283 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */;
+			productName = SDWebImageSwiftUI;
+		};
+		99B6EC772EF0C19100761283 /* SwiftfulUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 99B6EC762EF0C19100761283 /* XCRemoteSwiftPackageReference "SwiftfulUI" */;
+			productName = SwiftfulUI;
+		};
+		99B6EC9F2EF0CB1000761283 /* SFSymbols */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 99B6EC9E2EF0CB1000761283 /* XCRemoteSwiftPackageReference "SFSymbols" */;
+			productName = SFSymbols;
+		};
+		99B6ECC72EF0FA1200761283 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 99B6ECC62EF0FA1200761283 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		99B6ECC92EF0FA1200761283 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 99B6ECC62EF0FA1200761283 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		99B6ECCB2EF0FA1200761283 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 99B6ECC62EF0FA1200761283 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9995B3272EF0BB75004A0C6D /* Project object */;
 }
